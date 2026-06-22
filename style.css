@@ -1,0 +1,112 @@
+/* --- SÉLECTEURS GÉNERAUX --- */
+/* Sélectionne tout le document pour définir une police de base */
+body {
+  /* Définit la famille de police (Arial, puis sans-serif par défaut si Arial n'est pas disponible) */
+  font-family: Arial, sans-serif;
+  /* Supprime les marges extérieures par défaut du navigateur */
+  margin: 0;
+  /* Supprime les marges intérieures par défaut du navigateur */
+  padding: 0;
+  /* Définit une couleur de fond globale (un gris très clair) */
+  background-color: #f4f4f9;
+  /* Définit la couleur du texte principal (gris foncé) */
+  color: #333333;
+/* Fin des styles du body */
+}
+
+/* --- STYLES DES TITRES --- */
+/* Sélectionne les titres de niveau 1 */
+h1 {
+  /* Change la couleur du texte en bleu */
+  color: #0056b3;
+  /* Aligne le texte au centre */
+  text-align: center;
+  /* Ajoute un espace au-dessus du titre */
+  margin-top: 30px;
+/* Fin des styles de h1 */
+}
+
+/* Sélectionne les titres de niveau 2 */
+h2 {
+  /* Change la couleur du texte en une autre nuance de bleu */
+  color: #007bff;
+  /* Ajoute une bordure bleue en bas du titre */
+  border-bottom: 2px solid #007bff;
+  /* Ajoute de l'espace à l'intérieur, en bas du titre (avant la bordure) */
+  padding-bottom: 5px;
+/* Fin des styles de h2 */
+}
+
+/* --- STYLES DES SECTIONS --- */
+/* Sélectionne la balise main, qui contient le contenu principal */
+main {
+  /* Fixe une largeur maximale pour que le texte ne soit pas trop large sur grand écran */
+  max-width: 800px;
+  /* Centre la balise main horizontalement (auto ajoute une marge égale à gauche et à droite) */
+  margin: 0 auto;
+  /* Ajoute de l'espace à l'intérieur de la section (20 pixels de tous les côtés) */
+  padding: 20px;
+  /* Met une couleur de fond blanche pour la zone principale */
+  background-color: #ffffff;
+  /* Ajoute une légère ombre grise autour de la boîte pour faire un effet de profondeur */
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  /* Ajoute un espace en haut (sépare du header) */
+  margin-top: 20px;
+  /* Arrondit les coins de la boîte */
+  border-radius: 8px;
+/* Fin des styles de main */
+}
+
+/* --- STYLES DES IMAGES --- */
+/* Sélectionne toutes les balises img */
+img {
+  /* Force l'image à ne pas dépasser 100% de la largeur de son conteneur parent */
+  max-width: 100%;
+  /* Conserve les proportions de l'image (hauteur automatique) */
+  height: auto;
+  /* Ajoute une bordure arrondie à l'image */
+  border-radius: 5px;
+  /* Transforme l'image en bloc (par défaut elle est en ligne), ce qui permet de la centrer */
+  display: block;
+  /* Centre l'image horizontalement */
+  margin: 0 auto;
+/* Fin des styles des images */
+}
+
+/* --- STYLES DES COLONNES (LAYOUT FLEXBOX) --- */
+/* Sélectionne le conteneur principal des colonnes grâce à sa classe */
+.colonnes-container {
+  /* Active le mode Flexbox, qui permet d'aligner les éléments enfants très facilement */
+  display: flex;
+  /* Ajoute un espace de 20 pixels entre chaque colonne */
+  gap: 20px;
+  /* Permet aux colonnes de passer à la ligne suivante si l'écran est trop petit (sur mobile par exemple) */
+  flex-wrap: wrap;
+  /* Ajoute un espace au-dessus du conteneur de colonnes */
+  margin-top: 20px;
+/* Fin des styles du conteneur de colonnes */
+}
+
+/* Sélectionne chaque colonne individuellement grâce à sa classe */
+.colonne {
+  /* La colonne prendra 1 part de l'espace disponible (elles auront toutes la même largeur) */
+  flex: 1;
+  /* Fixe une largeur minimale de 200 pixels. Si l'écran est plus petit, flex-wrap les fera passer à la ligne */
+  min-width: 200px;
+  /* Change la couleur de fond de la colonne (un gris très clair) */
+  background-color: #e9ecef;
+  /* Ajoute de l'espace à l'intérieur de la colonne, pour que le texte ne touche pas les bords */
+  padding: 15px;
+  /* Arrondit les coins de la colonne */
+  border-radius: 5px;
+  /* Aligne le texte au centre à l'intérieur de la colonne */
+  text-align: center;
+/* Fin des styles de la colonne */
+}
+
+/* Change la couleur de fond spécifiquement pour les titres h3 à l'intérieur des colonnes */
+.colonne h3 {
+  /* Couleur de texte bleu foncé */
+  color: #343a40;
+/* Fin du style des h3 dans les colonnes */
+}

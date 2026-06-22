@@ -1,0 +1,85 @@
+<!-- Déclaration du type de document pour indiquer au navigateur qu'il s'agit d'une page HTML5 -->
+<!DOCTYPE html>
+<!-- Balise racine de la page HTML, l'attribut lang="fr" indique que la langue est le français -->
+<html lang="fr">
+  <!-- En-tête de la page, contient des informations invisibles pour l'utilisateur mais utiles pour le navigateur -->
+  <head>
+    <!-- Définit l'encodage des caractères en UTF-8 pour supporter les accents -->
+    <meta charset="UTF-8">
+    <!-- Définit la zone d'affichage pour que la page soit responsive (adaptée aux mobiles) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Le titre de la page, qui s'affiche dans l'onglet du navigateur -->
+    <title>Mon premier site web</title>
+    <!-- Lien vers le fichier CSS externe pour appliquer des styles à cette page -->
+    <link rel="stylesheet" href="style.css">
+  <!-- Fin de l'en-tête -->
+  </head>
+  <!-- Le corps de la page, contient tout ce qui sera visible à l'écran -->
+  <body>
+
+    <!-- Section principale pour regrouper le contenu d'en-tête -->
+    <header>
+      <!-- Un titre de niveau 1 (le plus important, généralement un seul par page) -->
+      <h1>Bienvenue sur mon site pour débutants !</h1>
+      <!-- Un paragraphe de texte -->
+      <p>Cette page a été créée pour apprendre les bases du HTML et du CSS.</p>
+    <!-- Fin de l'en-tête de la page -->
+    </header>
+
+    <!-- Section pour structurer le contenu principal -->
+    <main>
+      <!-- Un titre de niveau 2 (sous-titre) -->
+      <h2>1. Les textes et les paragraphes</h2>
+      <!-- Un autre paragraphe -->
+      <p>Le HTML permet de structurer le texte. Voici un paragraphe normal.</p>
+      <!-- Un paragraphe avec du texte en gras -->
+      <p>On peut aussi mettre du texte en <strong>gras</strong> ou en <em>italique</em>.</p>
+
+      <!-- Un titre de niveau 2 pour la section image -->
+      <h2>2. Afficher des images</h2>
+      <!-- Un paragraphe explicatif -->
+      <p>Voici comment on affiche une image :</p>
+      <!-- Une balise image. "src" est la source (le lien de l'image), "alt" est le texte alternatif si l'image ne charge pas -->
+      <img src="https://picsum.photos/400/200" alt="Une belle image aléatoire">
+
+      <!-- Un titre de niveau 2 pour la section des colonnes -->
+      <h2>3. Construire des colonnes (Layout)</h2>
+      <!-- Un conteneur générique (div) que nous allons utiliser pour créer des colonnes avec CSS -->
+      <div class="colonnes-container">
+        
+        <!-- Première colonne -->
+        <div class="colonne">
+          <!-- Un titre de niveau 3 pour la colonne -->
+          <h3>Colonne 1</h3>
+          <!-- Texte de la colonne -->
+          <p>Ceci est le texte de la première colonne. Nous utilisons CSS Flexbox pour les aligner.</p>
+        <!-- Fin de la première colonne -->
+        </div>
+
+        <!-- Deuxième colonne -->
+        <div class="colonne">
+          <!-- Un titre de niveau 3 pour la colonne -->
+          <h3>Colonne 2</h3>
+          <!-- Texte de la colonne -->
+          <p>Ceci est le texte de la deuxième colonne. On peut changer sa couleur de fond en CSS.</p>
+        <!-- Fin de la deuxième colonne -->
+        </div>
+
+        <!-- Troisième colonne -->
+        <div class="colonne">
+          <!-- Un titre de niveau 3 pour la colonne -->
+          <h3>Colonne 3</h3>
+          <!-- Texte de la colonne -->
+          <p>Ceci est le texte de la troisième colonne. Les colonnes s'adaptent à la taille de l'écran.</p>
+        <!-- Fin de la troisième colonne -->
+        </div>
+
+      <!-- Fin du conteneur des colonnes -->
+      </div>
+    <!-- Fin du contenu principal -->
+    </main>
+
+  <!-- Fin du corps de la page -->
+  </body>
+<!-- Fin du document HTML -->
+</html>
